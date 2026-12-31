@@ -1,2 +1,2 @@
 def total(items):
-    return len(items)
+    return sum(items)
